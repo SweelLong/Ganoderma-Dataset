@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Task-Object_Detection_|_Classification-blue?logo=opencv" alt="Task">
   <img src="https://img.shields.io/badge/Format-YOLOv8-orange?logo=yolo" alt="YOLOv8">
   <img src="https://img.shields.io/badge/License-Non--Commercial_Academic-red?logo=creativecommons" alt="License">
-  <img src="https://img.shields.io/badge/Size-~366MB-lightgrey?logo=databricks" alt="Size">
+  <img src="https://img.shields.io/badge/Size-~828MB-lightgrey?logo=databricks" alt="Size">
 </p>
 
 # Ganoderma Dataset
@@ -21,7 +21,7 @@ A Ganoderma (Reishi mushroom) image dataset for computer vision research.
 | 01 | Guangdong Academy of Agricultural Sciences (GDAAS) | [Link](https://www.gdaas.cn/gdvri/sqgk/mtjj/content/post_1246063.html) |
 | 02 | Ganoderma Computer Vision Model (Roboflow) | [Link](https://universe.roboflow.com/project01-610ou/ganoderma-bn3pi) |
 | 03 | PPBC Plant Photo Bank of China (link only, data not included) | [Link](https://ppbc.iplant.cn/sp/824278) |
-| 04 | Baidu PaddlePaddle AI Studio (link only, data not included) | [Link](https://aistudio.baidu.com/dataset/detail/370305/file) |
+| 04 | Baidu PaddlePaddle AI Studio | [Link](https://aistudio.baidu.com/dataset/detail/370305/file) |
 | 05 | Thesis Dataset Annotation (Roboflow) | [Link](https://universe.roboflow.com/5-fungi-dataset/thesis-dataset-annotation) |
 | 06 | Guangdong Forestry Bureau | [Link](https://lyj.gd.gov.cn/lmgd/gdxd/content/post_4453975.html) |
 | 07 | Tencent News — Bolo Purple Reishi Harvest Season | [Link](https://news.qq.com/rain/a/20250706A00B2000) |
@@ -36,8 +36,8 @@ A Ganoderma (Reishi mushroom) image dataset for computer vision research.
 | 01 | Government public information | Unclear | Copyright belongs to GDAAS; cite for non-commercial academic use |
 | 02 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | **Allowed (attribution required)** | 1,635 images, 2 classes (Ganoderma / else), by project01 |
 | 03 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) | **Limited (educational use)** | Watermark must be retained, no modification, non-commercial. **Data not included** in this repo |
-| 04 | [AI Studio User Agreement](https://ai.baidu.com/ai-doc/AISTUDIO/3k39vrahw) §2.11 | **Strictly prohibited** | No transfer, licensing, or third-party use allowed. **Data not included** in this repo |
-| 05 | Roboflow Universe user-uploaded | **Depends on uploader** | Check "Cite this Project" on the original page; defaults to All Rights Reserved if unspecified |
+| 04 | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) | **Allowed (attribution required)** | Baidu PaddlePaddle AI Studio dataset under Apache 2.0; free to use and redistribute |
+| 05 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | **Allowed (attribution required)** | 500 images, 6 classes (incl. Ganoderma Lucidum), by 5 Fungi Dataset |
 | 06 | Government public information | Unclear | Copyright belongs to Guangdong Forestry Bureau |
 | 07 | Tencent platform copyright | Unclear | Copyright belongs to Tencent / original author |
 | 08 | pycu.cn website copyright | Unclear | Copyright belongs to original author |
@@ -56,6 +56,7 @@ A Ganoderma (Reishi mushroom) image dataset for computer vision research.
 ```
 ├── 01-GDAAS/
 ├── 02-Ganoderma Computer Vision Model/
+├── 04-Baidu AI Studio/
 ├── 05-Thesis Dataset Annotation Computer Vision Model/
 ├── 06-Guangdong Forestry Bureau/
 ├── 07-Tencent News/

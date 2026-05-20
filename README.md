@@ -1,5 +1,4 @@
 <p align="center">
-<p align="center">
   <b>中文</b> | <a href="README_EN.md">English</a>
 </p>
 
@@ -8,7 +7,7 @@
   <img src="https://img.shields.io/badge/任务-目标检测_分类-blue?logo=opencv" alt="Task">
   <img src="https://img.shields.io/badge/格式-YOLOv8-orange?logo=yolo" alt="YOLOv8">
   <img src="https://img.shields.io/badge/许可-非商业_学术研究-red?logo=creativecommons" alt="License">
-  <img src="https://img.shields.io/badge/大小-~366MB-lightgrey?logo=databricks" alt="Size">
+  <img src="https://img.shields.io/badge/大小-~828MB-lightgrey?logo=databricks" alt="Size">
 </p>
 
 # 灵芝数据集
@@ -22,7 +21,7 @@
 | 01 | 广东省农业科学院蔬菜研究所 | [链接](https://www.gdaas.cn/gdvri/sqgk/mtjj/content/post_1246063.html) |
 | 02 | Ganoderma Computer Vision Model (Roboflow) | [链接](https://universe.roboflow.com/project01-610ou/ganoderma-bn3pi) |
 | 03 | PPBC 中国植物图像库（仅链接，数据未包含） | [链接](https://ppbc.iplant.cn/sp/824278) |
-| 04 | 百度飞桨星河社区（仅链接，数据未包含） | [链接](https://aistudio.baidu.com/dataset/detail/370305/file) |
+| 04 | 百度飞桨星河社区 | [链接](https://aistudio.baidu.com/dataset/detail/370305/file) |
 | 05 | Thesis Dataset Annotation (Roboflow) | [链接](https://universe.roboflow.com/5-fungi-dataset/thesis-dataset-annotation) |
 | 06 | 广东省林业局 | [链接](https://lyj.gd.gov.cn/lmgd/gdxd/content/post_4453975.html) |
 | 07 | 腾讯网·惠州博罗紫灵芝迎来采收时节 | [链接](https://news.qq.com/rain/a/20250706A00B2000) |
@@ -37,8 +36,8 @@
 | 01 | 政府网站公开信息 | 未明确 | 版权归广东省农业科学院蔬菜研究所所有，非商业学术用途引用 |
 | 02 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | **允许（需署名）** | 1635 张图片，2 类别（Ganoderma / else），上传者 project01 |
 | 03 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) | **教学用途有限允许** | 须保留水印、禁止修改、非商业。本仓库**未包含该数据**，仅保留链接及爬虫代码 |
-| 04 | [AI Studio 用户协议](https://ai.baidu.com/ai-doc/AISTUDIO/3k39vrahw) 第 2.11 条 | **严格禁止** | 禁止转让、许可、授权第三方使用。本仓库**未包含该数据**，仅保留链接 |
-| 05 | Roboflow Universe 用户上传 | **取决于上传者设定** | 同 02，需到原页面查看具体 license |
+| 04 | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) | **允许（需署名）** | 百度飞桨星河社区数据集，可自由使用及再分发，146 张图片 |
+| 05 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | **允许（需署名）** | 500 张图片，6 类别（含 Ganoderma Lucidum 等），上传者 5 Fungi Dataset |
 | 06 | 政府网站公开信息 | 未明确 | 版权归广东省林业局所有 |
 | 07 | 腾讯网平台版权 | 未明确 | 版权归腾讯 / 原作者所有 |
 | 08 | pycu.cn 网站版权 | 未明确 | 版权归原作者所有 |
@@ -57,7 +56,7 @@
 ```
 ├── 01-广东省农业科学院蔬菜研究所/
 ├── 02-Ganoderma Computer Vision Model/
-
+├── 04-百度飞桨星河社区/
 ├── 05-Thesis Dataset Annotation Computer Vision Model/
 ├── 06-广东省林业局/
 ├── 07-腾讯网惠州博罗紫灵芝迎来采收时节/
